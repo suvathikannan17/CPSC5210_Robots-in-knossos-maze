@@ -5,7 +5,7 @@
 #include <sstream>
 #include <string>
 
-// Test 7: Verify that the Maze class returns the correct row and column counts.
+// Test 1: Verify that the Maze class returns the correct row and column counts.
 TEST(MazeTest, CorrectRowsAndColumns) {
     Maze maze(15, 20, 0);
 
@@ -13,7 +13,7 @@ TEST(MazeTest, CorrectRowsAndColumns) {
     EXPECT_EQ(maze.getColumns(), 20);
 }
 
-// Test 8: Verify that the const operator[] can access maze cells.
+// Test 2: Verify that the const operator[] can access maze cells.
 TEST(MazeTest, ConstIndexOperator) {
     Maze maze(15, 15, 0);
 
@@ -23,7 +23,7 @@ TEST(MazeTest, ConstIndexOperator) {
     EXPECT_NE(constMaze[0][0], nullptr);
 }
 
-// Test 9: Verify that printing the maze produces the correct
+// Test 3: Verify that printing the maze produces the correct
 // number of rows and columns.
 TEST(MazeTest, PrintMaze) {
     Maze maze(15, 20, 0);

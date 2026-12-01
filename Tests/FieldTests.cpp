@@ -1,4 +1,3 @@
-
 #include <gtest/gtest.h>
 #include "Field.h"
 #include <utility>
