@@ -1,6 +1,11 @@
 Running main() from googletest/src/gtest_main.cc
-[==========] Running 131 tests from 7 test suites.
+[==========] Running 132 tests from 8 test suites.
 [----------] Global test environment set-up.
+[----------] 1 test from MazeGeneratorParityTest
+[ RUN      ] MazeGeneratorParityTest.OddDimensionsCarveLastInteriorRowAndColumn
+[       OK ] MazeGeneratorParityTest.OddDimensionsCarveLastInteriorRowAndColumn (6 ms)
+[----------] 1 test from MazeGeneratorParityTest (6 ms total)
+
 [----------] 40 tests from GameIOTest
 [ RUN      ] GameIOTest.MinimumAcceptedDimensions
 [       OK ] GameIOTest.MinimumAcceptedDimensions (0 ms)
@@ -306,8 +311,8 @@ Sword: A sharp blade that can slay the minotaur.
 [       OK ] MazeSizes/MazeGeneratorTest.AllOpenCellsAreConnected/1 (0 ms)
 [ RUN      ] MazeSizes/MazeGeneratorTest.AllOpenCellsAreConnected/2
 [       OK ] MazeSizes/MazeGeneratorTest.AllOpenCellsAreConnected/2 (0 ms)
-[----------] 18 tests from MazeSizes/MazeGeneratorTest (11 ms total)
+[----------] 18 tests from MazeSizes/MazeGeneratorTest (8 ms total)
 
 [----------] Global test environment tear-down
-[==========] 131 tests from 7 test suites ran. (36 ms total)
-[  PASSED  ] 131 tests.
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
