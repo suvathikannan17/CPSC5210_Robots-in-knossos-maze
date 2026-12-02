@@ -86,7 +86,7 @@ Maze successfully written to 'test_gameio_maze_output.txt'.
 [ RUN      ] GameIOTest.WriteMazeWithEmptyFilename
 Maze successfully written to 'last_maze_state.txt'.
 [       OK ] GameIOTest.WriteMazeWithEmptyFilename (0 ms)
-[----------] 40 tests from GameIOTest (4 ms total)
+[----------] 40 tests from GameIOTest (5 ms total)
 
 [----------] 3 tests from MazeTest
 [ RUN      ] MazeTest.CorrectRowsAndColumns
@@ -306,8 +306,8 @@ Sword: A sharp blade that can slay the minotaur.
 [       OK ] MazeSizes/MazeGeneratorTest.AllOpenCellsAreConnected/1 (0 ms)
 [ RUN      ] MazeSizes/MazeGeneratorTest.AllOpenCellsAreConnected/2
 [       OK ] MazeSizes/MazeGeneratorTest.AllOpenCellsAreConnected/2 (0 ms)
-[----------] 18 tests from MazeSizes/MazeGeneratorTest (8 ms total)
+[----------] 18 tests from MazeSizes/MazeGeneratorTest (11 ms total)
 
 [----------] Global test environment tear-down
-[==========] 131 tests from 7 test suites ran. (33 ms total)
+[==========] 131 tests from 7 test suites ran. (36 ms total)
 [  PASSED  ] 131 tests.

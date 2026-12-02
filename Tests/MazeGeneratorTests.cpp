@@ -160,6 +160,23 @@ TEST_P(MazeGeneratorTest, AllOpenCellsAreConnected) {
     EXPECT_EQ(reachableSpaces, totalOpenSpaces);
 }
 
+// // Mutant M1 killer: for ODD dimensions the DFS must reach the last interior
+// // row and column (rows-2 / cols-2). If the parity condition is inverted the
+// // DFS bound shrinks by one and those lines stay solid walls.
+// TEST(MazeGeneratorParityTest, OddDimensionsCarveLastInteriorRowAndColumn) {
+//     for (int attempt = 0; attempt < 20; ++attempt) {
+//         Maze maze(15, 15, 0);
+//         bool rowOpen = false;
+//         bool colOpen = false;
+//         for (int i = 1; i < 14; ++i) {
+//             if (maze[13][i]->getSymbol() == ' ') rowOpen = true;
+//             if (maze[i][13]->getSymbol() == ' ') colOpen = true;
+//         }
+//         EXPECT_TRUE(rowOpen);
+//         EXPECT_TRUE(colOpen);
+//     }
+// }
+
 // Run each test with different maze sizes
 INSTANTIATE_TEST_SUITE_P(
     MazeSizes,
