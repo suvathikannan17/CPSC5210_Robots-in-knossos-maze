@@ -1,0 +1,2601 @@
+Running main() from googletest/src/gtest_main.cc
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (41 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (67 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (57 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (59 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (41 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (42 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (45 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (40 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (39 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'last_maze_state.txt'.
+Maze successfully written to 'test_gameio_maze_output.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+[==========] 132 tests from 8 test suites ran. (38 ms total)
+[  PASSED  ] 132 tests.
+=======================================================
+You picked up:
+Shield: A sturdy shield that provides protection from minotaur attacks.
+=======================================================
+=======================================================
+You picked up:
+Hammer: A heavy hammer that can break through walls.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+=======================================================
+You picked up:
+War Mist: A mystical fog that temporarily limits vision.
+=======================================================
+=======================================================
+You picked up:
+Sword: A sharp blade that can slay the minotaur.
+=======================================================
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+ Enter the maze dimensions <rows, columns> (15-170): Error: Values must be between 15 and 170!
+Maze successfully written to 'test_gameio_maze_output.txt'.
+Maze successfully written to 'last_maze_state.txt'.
+[==========] 132 tests from 8 test suites ran. (37 ms total)
+[  PASSED  ] 132 tests.

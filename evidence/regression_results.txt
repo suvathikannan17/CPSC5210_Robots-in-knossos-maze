@@ -272,7 +272,7 @@ Sword: A sharp blade that can slay the minotaur.
 [       OK ] GameTestFixture.PlaceFieldsWithNoAvailablePositions (0 ms)
 [ RUN      ] GameTestFixture.PlaceItemsWithInsufficientSpace
 [       OK ] GameTestFixture.PlaceItemsWithInsufficientSpace (0 ms)
-[----------] 46 tests from GameTestFixture (18 ms total)
+[----------] 46 tests from GameTestFixture (17 ms total)
 
 [----------] 18 tests from MazeSizes/MazeGeneratorTest
 [ RUN      ] MazeSizes/MazeGeneratorTest.CorrectDimensions/0
@@ -314,5 +314,5 @@ Sword: A sharp blade that can slay the minotaur.
 [----------] 18 tests from MazeSizes/MazeGeneratorTest (8 ms total)
 
 [----------] Global test environment tear-down
-[==========] 132 tests from 8 test suites ran. (40 ms total)
+[==========] 132 tests from 8 test suites ran. (39 ms total)
 [  PASSED  ] 132 tests.

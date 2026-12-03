@@ -100,12 +100,12 @@ enable_testing()
 find_package(GTest CONFIG REQUIRED)
 
 add_executable(AllTests
-    tests/MazeGeneratorTests.cpp
-    tests/GameIOTests.cpp
-    tests/MazeTests.cpp
-    tests/FieldTests.cpp
-    tests/ItemTests.cpp
-    tests/GameTests.cpp
+    Tests/MazeGeneratorTests.cpp
+    Tests/GameIOTests.cpp
+    Tests/MazeTests.cpp
+    Tests/FieldTests.cpp
+    Tests/ItemTests.cpp
+    Tests/GameTests.cpp
     RobotInKnossosMaze/Maze.cpp
     RobotInKnossosMaze/MazeGenerator.cpp
     RobotInKnossosMaze/Field.cpp
