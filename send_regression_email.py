@@ -82,8 +82,8 @@ message.set_content(
 
     "Milestone 2 Testing Summary:\n"
     "Original Test Cases: 39\n"
-    "Newly Added Test Cases: 92\n"
-    "Final Test Cases: 131\n\n"
+    "Newly Added Test Cases: 93\n"
+    "Final Test Cases: 132\n\n"
 
     "Verified Code Coverage Results:\n"
     "Function Coverage: 100.00% (58/58)\n"
